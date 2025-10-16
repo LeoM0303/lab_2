@@ -1,0 +1,4 @@
+PineApple pcs 200 11.10
+Orange kg 120 15.30
+Banana kg 90 20.70
+Apple pcs 50 25.50
